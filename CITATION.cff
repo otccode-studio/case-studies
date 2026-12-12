@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you cite these case studies, please cite them as below."
+title: "OTC Code case studies: four production systems with measured results"
+type: dataset
+authors:
+  - name: "OTC Code"
+    website: "https://otccode.com"
+    email: "hello@otccode.com"
+  - given-names: "Beket"
+    family-names: "Mukhambetsagi"
+    affiliation: "OTC Code"
+abstract: "Case studies of four production systems built by OTC Code: an AI sales agent for wholesale order entry, a B2B marketplace, an AI nesting platform and an AI power controller, each with measured results."
+keywords:
+  - ai-agents
+  - order-entry
+  - b2b-marketplace
+  - nesting
+  - energy-efficiency
+  - case-study
+license: CC-BY-4.0
+url: "https://otccode.com"
+repository-code: "https://github.com/otccode-studio/case-studies"
+date-released: "2026-12-12"
