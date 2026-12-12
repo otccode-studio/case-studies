@@ -30,7 +30,7 @@ Test run on 2 December 2026: 100 hard orders, 549 lines, five languages (English
 | Typical order read and quoted | 4.2 s (longest, 28 lines: 13.7 s) |
 | AI cost of the whole run (100 orders + 300 follow-up questions) | $0.29 — under 1 cent per order |
 
-The report also lists what failed in the first round and the six lines the agent still gets wrong: [full test report](https://otccode.com/insights/ai-order-entry-agent-100-orders-test/). The test set is public under CC BY 4.0: [wholesale-order-entry-test-set](https://github.com/opttoyschina/wholesale-order-entry-test-set).
+The report also lists what failed in the first round and the six lines the agent still gets wrong: [full test report](https://otccode.com/insights/ai-order-entry-agent-100-orders-test/). The test set is public under CC BY 4.0: [wholesale-order-entry-test-set](https://github.com/otccode-studio/wholesale-order-entry-test-set).
 
 ## Why it works on a low-cost model
 

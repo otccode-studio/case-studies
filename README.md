@@ -12,7 +12,7 @@ Four production systems built by [OTC Code](https://otccode.com), the software s
 ## Why these cases matter to a buyer
 
 - **They are running, not mocked up.** Each case page runs the system itself: you press Calculate, flip a switch, or send an order and watch it work.
-- **The numbers are measured.** Dates, methods and sources are on each page; the open [wholesale order-entry test set](https://github.com/opttoyschina/wholesale-order-entry-test-set) lets anyone re-run the agent test.
+- **The numbers are measured.** Dates, methods and sources are on each page; the open [wholesale order-entry test set](https://github.com/otccode-studio/wholesale-order-entry-test-set) lets anyone re-run the agent test.
 - **They show range.** Computational geometry, AI search, language-model agents and real-time control of physical equipment — built by one team.
 
 ## Work with us
