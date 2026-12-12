@@ -1,8 +1,8 @@
 # B2B marketplace on our own live engine
 
-**What it is:** OPTTOYSCHINA ([opttoyschina.com](https://opttoyschina.com)), a wholesale marketplace OTC Code built, owns and runs
-**Case page:** [otccode.com/work/marketplace](https://otccode.com/work/marketplace/)
-**Service built on it:** [marketplace development](https://otccode.com/services/marketplace-development/)
+- **What it is:** OPTTOYSCHINA ([opttoyschina.com](https://opttoyschina.com)), a wholesale marketplace OTC Code built, owns and runs
+- **Case page:** [otccode.com/work/marketplace](https://otccode.com/work/marketplace/)
+- **Service built on it:** [marketplace development](https://otccode.com/services/marketplace-development/)
 
 ## The challenge
 

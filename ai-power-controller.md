@@ -1,7 +1,7 @@
 # AI power controller (Energy-S)
 
-**Case page:** [otccode.com/work/energy](https://otccode.com/work/energy/) — flip the switch and watch the AI decide
-**Network:** 0.4 kV, 3 × 380 V, 50 Hz
+- **Case page:** [otccode.com/work/energy](https://otccode.com/work/energy/) — flip the switch and watch the AI decide
+- **Network:** 0.4 kV, 3 × 380 V, 50 Hz
 
 ## The problem
 

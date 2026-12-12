@@ -1,8 +1,8 @@
 # AI sales & order-entry agent for wholesale distributors
 
-**Client type:** small and mid-sized B2B distributors in the USA, Canada, Europe and the Gulf
-**Status:** live public demo at [otccode.com/demo/ai-sales-agent](https://otccode.com/demo/ai-sales-agent/)
-**Built by:** OTC Code
+- **Client type:** small and mid-sized B2B distributors in the USA, Canada, Europe and the Gulf
+- **Status:** live public demo at [otccode.com/demo/ai-sales-agent](https://otccode.com/demo/ai-sales-agent/)
+- **Built by:** OTC Code
 
 ## The problem
 

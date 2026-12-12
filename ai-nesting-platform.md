@@ -1,7 +1,7 @@
 # AI nesting platform for garment factories
 
-**Product:** Hasmik ([hasmik.ai](https://hasmik.ai)), our customer's platform for garment brands and factories, built by OTC Code
-**Case page:** [otccode.com/work/nesting](https://otccode.com/work/nesting/) — run the engine on 48 pieces in your browser
+- **Product:** Hasmik ([hasmik.ai](https://hasmik.ai)), our customer's platform for garment brands and factories, built by OTC Code
+- **Case page:** [otccode.com/work/nesting](https://otccode.com/work/nesting/) — run the engine on 48 pieces in your browser
 
 ## The challenge
 
